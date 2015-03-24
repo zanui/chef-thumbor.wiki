@@ -34,3 +34,30 @@ If you're not the picture-kind-of-guy here is a quick break down on steps to go 
 - Click link `start`
 
 Wait until it's `status` is ready and test it with "`http://Public-Instance-IP/unsafe/300x200/placehold.it/300x120/E8117F/ffffff.jpg`".
+
+# Steps with Screenshots
+
+1. Open AWS OpsWorks
+![](https://raw.githubusercontent.com/zanui/chef-thumbor/master/docs/thumbor-Stack-on-AWS-OpsWorks-in-10-minutes/1-open-opsworks.png)
+2. Add Stack
+![](https://raw.githubusercontent.com/zanui/chef-thumbor/master/docs/thumbor-Stack-on-AWS-OpsWorks-in-10-minutes/2-add-stack.png)
+3. Fill in stack form details
+![](https://raw.githubusercontent.com/zanui/chef-thumbor/master/docs/thumbor-Stack-on-AWS-OpsWorks-in-10-minutes/3-fill-stack-form.png)
+4. Add layer
+![](https://raw.githubusercontent.com/zanui/chef-thumbor/master/docs/thumbor-Stack-on-AWS-OpsWorks-in-10-minutes/4-add-layer.png)
+5. Fill in layer form details
+![](https://raw.githubusercontent.com/zanui/chef-thumbor/master/docs/thumbor-Stack-on-AWS-OpsWorks-in-10-minutes/5-fill-layer-form.png)
+6. Click "Recipes"
+![](https://raw.githubusercontent.com/zanui/chef-thumbor/master/docs/thumbor-Stack-on-AWS-OpsWorks-in-10-minutes/6-layer-recipes.png)
+7. Add thumbor recipe to `setup` step
+![](https://raw.githubusercontent.com/zanui/chef-thumbor/master/docs/thumbor-Stack-on-AWS-OpsWorks-in-10-minutes/7-layer-recipes-form.png)
+8. Click `Add an instance`
+![](https://raw.githubusercontent.com/zanui/chef-thumbor/master/docs/thumbor-Stack-on-AWS-OpsWorks-in-10-minutes/8-add-instance.png)
+9. Fill in instance form details
+![](https://raw.githubusercontent.com/zanui/chef-thumbor/master/docs/thumbor-Stack-on-AWS-OpsWorks-in-10-minutes/9-add-instance-form.png)
+10. Start the instance from the instance list
+![](https://raw.githubusercontent.com/zanui/chef-thumbor/master/docs/thumbor-Stack-on-AWS-OpsWorks-in-10-minutes/10-instance-list.png)
+11. Wait until it's provisioned.
+![](https://raw.githubusercontent.com/zanui/chef-thumbor/master/docs/thumbor-Stack-on-AWS-OpsWorks-in-10-minutes/11-start-instance.png)
+12. Test your instance with "`http://Public-Instance-IP/unsafe/300x200/placehold.it/300x120/E8117F/ffffff.jpg`"
+![](https://raw.githubusercontent.com/zanui/chef-thumbor/master/docs/thumbor-Stack-on-AWS-OpsWorks-in-10-minutes/12-test-instance.png)
